@@ -87,7 +87,6 @@ export default function AboutPage() {
         <div className={s.wrap}>
           <div className={s.secHead}>
             <h2 id="h-staedte">Unsere Städte</h2>
-            <p>Jede Stadt hat ihre eigene Seite.</p>
           </div>
           <div className={s.cities}>
             {cities.map((c) => {
