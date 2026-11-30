@@ -7,6 +7,14 @@ const nextConfig: NextConfig = {
       { hostname: "picsum.photos" },
     ],
   },
+  async rewrites() {
+    return {
+      // Redaktionssystem: luckyfounders.club/admin → public/admin/index.html
+      beforeFiles: [{ source: "/admin", destination: "/admin/index.html" }],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
 };
 
 export default nextConfig;

@@ -1,0 +1,49 @@
+{
+  "founders": [
+    {
+      "name": "Nico",
+      "brand": "Buero",
+      "city": "stuttgart",
+      "field": "Kreativstudio für Branding, Design, Film und Foto",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/nico-buero.webp"
+    },
+    {
+      "name": "Oz",
+      "brand": "OM Yoga",
+      "city": "stuttgart",
+      "field": "Yogastudio für Hot Yoga, Vinyasa und Yin",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/oz-om-yoga.webp"
+    },
+    {
+      "name": "Raoul",
+      "brand": "Raoul Projects",
+      "city": "stuttgart",
+      "field": "",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/raoul-raoul-projects.webp"
+    },
+    {
+      "name": "Rosa",
+      "brand": "Ape Ro",
+      "city": "stuttgart",
+      "field": "Mobile Aperitivo-Bar",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/rosa-ape-ro.webp"
+    },
+    {
+      "name": "Tabea",
+      "brand": "Töpfertempel",
+      "city": "stuttgart",
+      "field": "Töpferwerkstatt mit Kursen und offener Werkstatt",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/tabea-toepfertempel.webp"
+    }
+  ]
+}
