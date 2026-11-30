@@ -126,7 +126,6 @@ export default async function CityPage({ params }: Props) {
                   ? `Wer steckt hinter den kleinen Marken in ${city.name}? Hier stellen wir dir ${fs.length} Gründer*innen aus dem Club vor.`
                   : `Wir sammeln gerade die ersten Gründer*innen aus ${city.name}.`}
               </p>
-              {live && <p className={s.hint}>Fahr mit der Maus über ein Porträt, um Name und Marke zu sehen.</p>}
             </div>
           </div>
           <nav className={s.ctabs} aria-label="Städte">
