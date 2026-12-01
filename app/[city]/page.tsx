@@ -135,6 +135,7 @@ export default async function CityPage({ params }: Props) {
                 {!c.live && <sup className={s.soonTag}>bald</sup>}
               </Link>
             ))}
+            <Link href="/apply">Deine Stadt?</Link>
           </nav>
           {live ? (
             <div className={s.pgrid}>
