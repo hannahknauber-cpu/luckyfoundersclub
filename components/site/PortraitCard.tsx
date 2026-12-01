@@ -18,7 +18,7 @@ export default function PortraitCard({ founder, city, priority = false }: { foun
       <div className={s.pcCap}>
         <p className={s.pcBrand}>{founder.brand}</p>
         <h3>{founder.name}</h3>
-        {founder.field ? <p className={s.pcField}>{founder.field}</p> : null}
+        <p className={s.pcField}>{founder.field ?? ""}</p>
         {web || ig ? (
           <p className={s.pcLinks}>
             {web ? (
