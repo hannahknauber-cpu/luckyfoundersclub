@@ -47,6 +47,7 @@ function Header({ current }: { current: string }) {
               {!c.live && <SoonTag />}
             </Link>
           ))}
+          <Link href="/apply">Deine Stadt?</Link>
           <span className={s.sep} aria-hidden="true" />
           <Link href="/about" aria-current={current === "about" ? "page" : undefined}>
             Über uns
@@ -69,6 +70,7 @@ function Header({ current }: { current: string }) {
                 {!c.live && <SoonTag />}
               </Link>
             ))}
+            <Link href="/apply">Deine Stadt?</Link>
             <span className={s.menuLabel}>Club</span>
             <Link href="/about">Über uns</Link>
             <Link href="/apply" className={s.menuCta}>
