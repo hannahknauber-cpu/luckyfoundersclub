@@ -1,12 +1,12 @@
-import { DM_Sans, Nunito } from "next/font/google";
+import localFont from "next/font/local";
+import { DM_Sans } from "next/font/google";
 
-/* Nunito ist der runde Ersatz für die Markenschrift GT Maru,
-   bis eine Web-Lizenz von Grilli Type vorliegt. */
-export const displayFont = Nunito({
-  subsets: ["latin"],
-  weight: ["800", "900"],
+/* Markenschrift GT Maru (Grilli Type, Web-Lizenz vorhanden) */
+export const displayFont = localFont({
+  src: [{ path: "../public/fonts/GT-Maru-Bold.woff", weight: "700", style: "normal" }],
   variable: "--lfc-display",
   display: "swap",
+  fallback: ["ui-rounded", "system-ui", "sans-serif"],
 });
 
 export const textFont = DM_Sans({
