@@ -123,7 +123,7 @@ export default async function CityPage({ params }: Props) {
             <div>
               <p className={s.intro}>
                 {live
-                  ? `Wer steckt hinter den kleinen Marken in ${city.name}? Hier stellen wir dir ${fs.length} Gründer*innen aus dem Club vor.`
+                  ? `Wer steckt hinter den Marken in ${city.name}? Hier stellen wir dir ${fs.length} Gründer*innen aus dem Club vor.`
                   : `Wir sammeln gerade die ersten Gründer*innen aus ${city.name}.`}
               </p>
             </div>
