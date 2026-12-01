@@ -109,6 +109,12 @@ export default function AboutPage() {
                 </Link>
               );
             })}
+            <Link href="/apply" className={s.city}>
+              <div className={`${s.empty} ${s.emptyOpen}`}>?</div>
+              <h3>Deine Stadt?</h3>
+              <p>Du willst den Club in deine Stadt holen? Bewirb dich.</p>
+              <span className={s.go}>Bewerben →</span>
+            </Link>
           </div>
         </div>
       </section>
