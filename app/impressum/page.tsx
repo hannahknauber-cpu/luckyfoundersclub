@@ -36,8 +36,6 @@ export default function Impressum() {
             <address>
               Hannah Knauber
               <br />
-              Lucky Founders Club
-              <br />
               Burgstallstraße 68
               <br />
               70199 Stuttgart
