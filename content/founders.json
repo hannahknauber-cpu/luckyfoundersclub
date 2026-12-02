@@ -1,6 +1,24 @@
 {
   "founders": [
     {
+      "name": "Anja",
+      "brand": "Pudel Unlimited",
+      "city": "stuttgart",
+      "field": "",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/anja-pudel-unlimited.webp"
+    },
+    {
+      "name": "Katja",
+      "brand": "Katja Mangold Fotografie",
+      "city": "stuttgart",
+      "field": "Fotografie",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/katja-mangold-fotografie.webp"
+    },
+    {
       "name": "Nico",
       "brand": "Buero",
       "city": "stuttgart",
@@ -8,6 +26,15 @@
       "website": "",
       "instagram": "",
       "image": "/founders/nico-buero.webp"
+    },
+    {
+      "name": "Nora",
+      "brand": "STUDIO KNOT",
+      "city": "stuttgart",
+      "field": "",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/nora-studio-knot.webp"
     },
     {
       "name": "Oz",
