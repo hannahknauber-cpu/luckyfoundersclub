@@ -41,14 +41,37 @@ function Header({ current }: { current: string }) {
           <span className={s.logoText}>Lucky Founders Club</span>
         </Link>
         <nav className={s.dnav} aria-label="Hauptnavigation">
-          {cities.map((c) => (
-            <Link key={c.slug} href={`/${c.slug}`} aria-current={current === c.slug ? "page" : undefined}>
-              {c.name}
-              {!c.live && <SoonTag />}
-            </Link>
-          ))}
-          <Link href="/apply">Deine Stadt?</Link>
-          <span className={s.sep} aria-hidden="true" />
+          <div className={s.drop}>
+            <button
+              type="button"
+              className={`${s.dropBtn} ${cities.some((c) => c.slug === current) ? s.dropOn : ""}`}
+              aria-haspopup="true"
+            >
+              {cities.find((c) => c.slug === current)?.name ?? "Städte"}
+              <svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6">
+                <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" />
+              </svg>
+            </button>
+            <div className={s.dropPanel}>
+              <ul>
+                {cities.map((c) => (
+                  <li key={c.slug}>
+                    <Link
+                      href={`/${c.slug}`}
+                      className={c.live ? s.dropLive : undefined}
+                      aria-current={current === c.slug ? "page" : undefined}
+                    >
+                      {c.name}
+                      {!c.live && <SoonTag />}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <Link className={s.dropMore} href="/apply">
+                Deine Stadt? <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+          </div>
           <Link href="/about" aria-current={current === "about" ? "page" : undefined}>
             Über uns
           </Link>
