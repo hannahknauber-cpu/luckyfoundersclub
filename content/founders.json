@@ -1,0 +1,76 @@
+{
+  "founders": [
+    {
+      "name": "Anja",
+      "brand": "Pudel Unlimited",
+      "city": "stuttgart",
+      "field": "Creative Studio",
+      "website": "",
+      "instagram": "",
+      "image": "/anja-pudel-unlimited.webp"
+    },
+    {
+      "name": "Katja",
+      "brand": "Katja Mangold Fotografie",
+      "city": "stuttgart",
+      "field": "Fotografie",
+      "website": "",
+      "instagram": "",
+      "image": "/katja-mangold-fotografie.webp"
+    },
+    {
+      "name": "Nico",
+      "brand": "Buero",
+      "city": "stuttgart",
+      "field": "Kreativstudio für Branding, Design, Film und Foto",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/nico-buero.webp"
+    },
+    {
+      "name": "Nora",
+      "brand": "STUDIO KNOT",
+      "city": "stuttgart",
+      "field": "Tufting Studio",
+      "website": "",
+      "instagram": "",
+      "image": "/nora-studio-knot.webp"
+    },
+    {
+      "name": "Oz",
+      "brand": "OM Yoga",
+      "city": "stuttgart",
+      "field": "Yogastudio für Hot Yoga, Vinyasa und Yin",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/oz-om-yoga.webp"
+    },
+    {
+      "name": "Raoul",
+      "brand": "Raoul Projects",
+      "city": "stuttgart",
+      "field": "Kreative Eventagentur",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/raoul-raoul-projects.webp"
+    },
+    {
+      "name": "Rosa",
+      "brand": "Ape_Ro",
+      "city": "stuttgart",
+      "field": "Mobile Aperitivo-Bar",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/rosa-ape-ro.webp"
+    },
+    {
+      "name": "Tabea",
+      "brand": "Töpfertempel",
+      "city": "stuttgart",
+      "field": "Töpferwerkstatt mit Kursen und offener Werkstatt",
+      "website": "",
+      "instagram": "",
+      "image": "/founders/tabea-toepfertempel.webp"
+    }
+  ]
+}
