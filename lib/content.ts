@@ -30,7 +30,10 @@ export const cities: City[] = (citiesData.cities as City[]).filter((c) => c.slug
 export const founders: Founder[] = foundersData.founders as Founder[];
 
 export function foundersIn(slug: string): Founder[] {
-  return founders.filter((f) => f.city === slug);
+  // immer alphabetisch nach Vorname, egal in welcher Reihenfolge sie eingetragen wurden
+  return founders
+    .filter((f) => f.city === slug)
+    .sort((a, b) => a.name.localeCompare(b.name, "de", { sensitivity: "base" }));
 }
 
 export function liveCities(): City[] {
