@@ -54,6 +54,22 @@
 .dnav a { text-decoration: none; font-weight: 500; padding: 6px 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 .dnav a:hover, .dnav a[aria-current="page"] { border-color: var(--orange); }
 .dnav a[aria-current="page"] { font-weight: 700; }
+/* Städte-Dropdown: wächst mit beliebig vielen Städten, Header bleibt schlank */
+.drop { position: relative; }
+.dropBtn { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 500; color: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: 6px 0; cursor: pointer; white-space: nowrap; }
+.dropBtn svg { transition: transform .2s; }
+.dropOn { font-weight: 700; border-color: var(--orange); }
+.drop:hover .dropBtn, .drop:has(:focus-visible) .dropBtn { border-color: var(--orange); }
+.drop:hover .dropBtn svg, .drop:has(:focus-visible) .dropBtn svg { transform: rotate(180deg); }
+.dropPanel { position: absolute; top: 100%; left: -20px; padding-top: 14px; min-width: 230px; opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .15s, transform .15s, visibility .15s; }
+.drop:hover .dropPanel, .drop:has(:focus-visible) .dropPanel { opacity: 1; visibility: visible; transform: none; }
+.dropPanel > ul, .dropMore { background: #fff; border: 1px solid var(--ink); }
+.dropPanel > ul { list-style: none; margin: 0; padding: 8px 0; border-bottom: 0; border-radius: 10px 10px 0 0; }
+.dnav .dropPanel a { display: flex; align-items: baseline; padding: 9px 20px; border: 0; font: 700 20px/1.2 var(--display); color: var(--muted); }
+.dnav .dropPanel a.dropLive { color: var(--ink); }
+.dnav .dropPanel a:hover, .dnav .dropPanel a[aria-current="page"] { color: var(--orange-text); }
+.dnav .dropPanel .dropMore { justify-content: space-between; border: 1px solid var(--ink); border-radius: 0 0 10px 10px; background: var(--cream); font: 700 16px var(--text); color: var(--ink); padding: 14px 20px; }
+.dnav .dropPanel .dropMore:hover { background: var(--orange); color: var(--ink); }
 .sep { width: 1px; height: 20px; background: var(--line); }
 .soonTag { font-size: 11px; color: var(--muted); margin-left: 0.35em; vertical-align: super; }
 .cta { font-weight: 700; text-decoration: none; padding: 10px 18px; background: var(--ink); color: #fff !important; border-radius: 6px; white-space: nowrap; }
@@ -185,8 +201,6 @@
   .ctabs { gap: 24px; }
 }
 @media (max-width: 420px) { .logoText { display: none; } }
-/* Ab 5 Städten passt die Navigation erst ab ca. 1040px in eine Zeile */
-@media (max-width: 1040px) { .dnav, .topInner > .cta { display: none; } .menu { display: block; } }
 @media (prefers-reduced-motion: reduce) {
   .site * { transition: none !important; }
 }
