@@ -8,7 +8,7 @@
   "tagline": "Exklusive Community für kreative Founder. Erzähle deine Gründungsgeschichte, vernetze dich und lerne von den Besten!",
   "about": {
     "headline": "Über den Club",
-    "definition": "Der Lucky Founders Club (LFC) ist eine Community und Medienmarke für kreative Gründer*innen. Er erzählt Gründungsgeschichten mit Porträts und Video-Content, vernetzt Founder untereinander und stellt sie Stadt für Stadt in ganz Deutschland vor. Gestartet ist der Club 2026 in Stuttgart.",
+    "definition": "Der Lucky Founders Club (LFC) ist ein Community-Projekt für kreative Gründer*innen. Er erzählt Gründungsgeschichten mit Porträts und Video-Content, vernetzt Founder untereinander und stellt sie Stadt für Stadt in ganz Deutschland vor. Gestartet ist der Club 2026 in Stuttgart.",
     "paragraphs": [
       "Hinter fast jeder kleinen Marke steckt eine Gründungsgeschichte, die kaum jemand kennt. Genau die erzählen wir.",
       "Wir besuchen Founder dort, wo sie arbeiten, filmen und fotografieren sie und zeigen sie auf Instagram und hier auf der Website. Und weil Gründen allein schwerer ist: Im Club vernetzen sich die Founder und lernen voneinander.",
@@ -18,7 +18,7 @@
   "facts": [
     {
       "label": "Gestartet",
-      "value": "Februar 2026"
+      "value": "Februar 2026, gerade im Aufbau"
     },
     {
       "label": "Erste Stadt",
@@ -36,7 +36,7 @@
   "faq": [
     {
       "question": "Was ist der Lucky Founders Club?",
-      "answer": "Der Lucky Founders Club (LFC) ist eine Community und Medienmarke für kreative Gründer*innen. Er erzählt Gründungsgeschichten mit Porträts und Video-Content, vernetzt Founder untereinander und stellt sie Stadt für Stadt in ganz Deutschland vor. Gestartet ist der Club 2026 in Stuttgart."
+      "answer": "Der Lucky Founders Club (LFC) ist ein Community-Projekt für kreative Gründer*innen. Er erzählt Gründungsgeschichten mit Porträts und Video-Content, vernetzt Founder untereinander und stellt sie Stadt für Stadt in ganz Deutschland vor. Gestartet ist der Club 2026 in Stuttgart."
     },
     {
       "question": "In welchen Städten ist der Club aktiv?",
@@ -47,13 +47,17 @@
       "answer": "Über das Bewerbungsformular unter „Join the club“. Es dauert rund zwei Minuten. Danach melden wir uns für ein Kennenlernen."
     },
     {
+      "question": "Was kostet die Teilnahme?",
+      "answer": "Gerade bauen wir den Club gemeinsam mit den ersten Foundern auf. Nach und nach entstehen daraus feste Formen der Mitgliedschaft, von der Vorstellung auf unseren Kanälen bis zur gemeinsamen Content-Produktion. Wer jetzt dabei ist, gestaltet mit, wie das aussieht."
+    },
+    {
       "question": "Wer steckt hinter dem Lucky Founders Club?",
       "answer": "Hannah aus Stuttgart hat den Lucky Founders Club im Februar 2026 gegründet. Sie produziert Video- und Social-Content für Gründer*innen und junge Marken."
     }
   ],
   "join": {
     "headline": "Deine Story gehört hierher.",
-    "text": "Bewirb dich in zwei Minuten. Wir melden uns für ein Kennenlernen.",
+    "text": "Wir bauen den Club gerade mit den ersten Gründer*innen jeder Stadt auf. Bewirb dich in zwei Minuten, wir melden uns für ein Kennenlernen.",
     "button": "Join the club"
   },
   "footer": {
