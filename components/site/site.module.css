@@ -185,6 +185,8 @@
   .ctabs { gap: 24px; }
 }
 @media (max-width: 420px) { .logoText { display: none; } }
+/* Ab 5 Städten passt die Navigation erst ab ca. 1040px in eine Zeile */
+@media (max-width: 1040px) { .dnav, .topInner > .cta { display: none; } .menu { display: block; } }
 @media (prefers-reduced-motion: reduce) {
   .site * { transition: none !important; }
 }
