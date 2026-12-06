@@ -89,8 +89,23 @@
 .btnBig { font-size: clamp(18px, 1.6vw, 22px); padding: 18px 34px; }
 
 /* Startseite */
-.landing { display: grid; align-items: center; min-height: calc(100vh - 73px); min-height: calc(100svh - 73px); padding-block: 48px; }
-.landing h1 { hyphens: manual; overflow-wrap: break-word; font-size: clamp(30px, 7.4vw, 120px); line-height: 1; max-width: none; margin-bottom: clamp(32px, 4vw, 56px); }
+.landing { display: grid; grid-template-rows: 1fr auto; min-height: calc(100vh - 73px); min-height: calc(100svh - 73px); padding-block: clamp(32px, 6vh, 72px) clamp(24px, 5vh, 56px); gap: clamp(32px, 5vh, 56px); overflow: hidden; }
+.landingText { align-self: center; }
+.landing h1 { hyphens: manual; overflow-wrap: break-word; font-size: clamp(30px, 7.4vw, 120px); line-height: 1; max-width: none; margin-bottom: clamp(28px, 4vw, 56px); }
+
+/* Keyvisual: Porträtband, läuft langsam durch, pausiert beim Hovern */
+.reel { position: relative; height: clamp(190px, 32vh, 360px); overflow: hidden; }
+.reelTrack { display: flex; width: max-content; height: 100%; animation: reel 60s linear infinite; }
+.reel:hover .reelTrack, .reel:focus-within .reelTrack { animation-play-state: paused; }
+.reelList { display: flex; gap: clamp(10px, 1.2vw, 18px); height: 100%; margin: 0; padding: 0 clamp(10px, 1.2vw, 18px) 0 0; list-style: none; }
+.reelList li { height: 100%; aspect-ratio: 4 / 5; }
+.reelList a { position: relative; display: block; height: 100%; overflow: hidden; background: var(--ink); color: #fff; text-decoration: none; border-radius: 4px; }
+.reelList img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); transition: filter 0.45s ease, transform 0.6s ease; }
+.reelList a:hover img, .reelList a:focus-visible img { filter: none; transform: scale(1.03); }
+.reelCap { position: absolute; inset: auto 0 0 0; padding: 40px 12px 12px; font: 700 clamp(14px, 1.2vw, 17px)/1.2 var(--display); background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)); opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
+.reelCap small { display: block; margin-top: 3px; font: 500 12px var(--text); opacity: 0.85; }
+.reelList a:hover .reelCap, .reelList a:focus-visible .reelCap { opacity: 1; transform: none; }
+@keyframes reel { to { transform: translateX(-50%); } }
 
 /* Kopf von Unterseiten */
 .chead { padding-block: clamp(32px, 5vw, 64px) 0; }
@@ -104,8 +119,9 @@
 @media (hover: none) { .hint { display: none; } }
 
 /* Städte-Reiter */
-.ctabs { display: flex; gap: 32px; border-bottom: 1px solid var(--ink); margin-top: 40px; overflow-x: auto; }
-.ctabs a { text-decoration: none; font-size: 18px; padding: 0 0 16px; border-bottom: 4px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.ctabs { display: flex; gap: 32px; border-bottom: 1px solid var(--ink); margin-top: 40px; overflow-x: auto; scrollbar-width: none; }
+.ctabs::-webkit-scrollbar { display: none; }
+.ctabs a { flex: none; text-decoration: none; font-size: 18px; padding: 0 0 16px; border-bottom: 4px solid transparent; margin-bottom: -1px; white-space: nowrap; }
 .ctabs a:hover { border-color: var(--line); }
 .ctabs a[aria-current="page"] { font-weight: 700; border-color: var(--orange); }
 
@@ -198,9 +214,17 @@
   .pcField { display: none; }
   .pcLinks a { font-size: 12px; padding: 4px 9px; }
   .ft { grid-template-columns: 1fr; }
-  .ctabs { gap: 24px; }
+  .ctabs { gap: 22px; margin-top: 28px; padding-top: 12px; -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+  .ctabs a { font-size: 17px; padding-bottom: 12px; }
+  .ctabs a:last-child { padding-right: 40px; }
+  .chead h1 { font-size: 44px; }
+  .landing { min-height: calc(100svh - 73px); }
+  .landing h1 { font-size: clamp(34px, 10.5vw, 56px); }
+  .reel { height: clamp(200px, 34svh, 300px); }
 }
 @media (max-width: 420px) { .logoText { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   .site * { transition: none !important; }
+  .reelTrack { animation: none; }
+  .reel { overflow-x: auto; }
 }
