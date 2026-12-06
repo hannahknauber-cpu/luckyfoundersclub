@@ -238,6 +238,14 @@ export default function ApplyPage() {
                 required
                 className={textareaClass}
               />
+              <p className="text-sm leading-relaxed text-white">
+                Deine Angaben verwenden wir nur, um deine Bewerbung zu bearbeiten und mit dir Kontakt aufzunehmen. Mehr
+                dazu in unserer{" "}
+                <Link href="/impressum#datenschutz" className="underline underline-offset-2">
+                  Datenschutzerklärung
+                </Link>
+                .
+              </p>
             </div>
           )}
 

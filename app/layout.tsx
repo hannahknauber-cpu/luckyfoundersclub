@@ -12,16 +12,16 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://luckyfoundersclub.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.luckyfounders.club";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    default: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
     template: "%s | Lucky Founders Club",
   },
   description:
-    "Exklusive Community für ambitionierte Founder aus Stuttgart. Vernetze dich, lerne von den Besten und baue gemeinsam etwas Großes. Jetzt bewerben.",
+    "Kreative Gründer*innenstories aus Deutschland: Der Lucky Founders Club stellt Founder Stadt für Stadt vor. Gestartet in Stuttgart. Join the club.",
   keywords: [
     "Lucky Founders Club",
     "Gründer Community",
@@ -37,12 +37,12 @@ export const metadata: Metadata = {
     locale: "de_DE",
     url: siteUrl,
     siteName: "Lucky Founders Club",
-    title: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für ambitionierte Founder. Vernetze dich und baue gemeinsam etwas Großes.",
+      "Exklusive Community für kreative Founder. Erzähle deine Gründungsgeschichte, vernetze dich und lerne von den Besten!",
     images: [
       {
-        url: "/LFC_Logo_Colored_Sand.png",
+        url: "/lfc/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Lucky Founders Club",
@@ -51,9 +51,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für ambitionierte Founder. Vernetze dich und baue gemeinsam etwas Großes.",
+      "Exklusive Community für kreative Founder. Erzähle deine Gründungsgeschichte, vernetze dich und lerne von den Besten!",
+    images: ["/lfc/og-image.jpg"],
   },
   robots: {
     index: true,
