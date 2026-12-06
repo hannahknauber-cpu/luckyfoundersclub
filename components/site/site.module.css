@@ -91,10 +91,10 @@
 /* Startseite */
 .landing { display: grid; grid-template-rows: 1fr auto; min-height: calc(100vh - 73px); min-height: calc(100svh - 73px); padding-block: clamp(32px, 6vh, 72px) clamp(24px, 5vh, 56px); gap: clamp(32px, 5vh, 56px); overflow: hidden; }
 .landingText { align-self: center; }
-.landing h1 { hyphens: manual; overflow-wrap: break-word; font-size: clamp(30px, 7.4vw, 120px); line-height: 1; max-width: none; margin-bottom: clamp(28px, 4vw, 56px); }
+.landing h1 { hyphens: manual; overflow-wrap: break-word; font-size: clamp(30px, min(6.4vw, 11vh), 112px); line-height: 1; max-width: none; margin-bottom: clamp(24px, 4vh, 48px); }
 
 /* Keyvisual: Porträtband, läuft langsam durch, pausiert beim Hovern */
-.reel { position: relative; height: clamp(190px, 32vh, 360px); overflow: hidden; }
+.reel { position: relative; height: clamp(190px, 29vh, 340px); overflow: hidden; }
 .reelTrack { display: flex; width: max-content; height: 100%; animation: reel 60s linear infinite; }
 .reel:hover .reelTrack, .reel:focus-within .reelTrack { animation-play-state: paused; }
 .reelList { display: flex; gap: clamp(10px, 1.2vw, 18px); height: 100%; margin: 0; padding: 0 clamp(10px, 1.2vw, 18px) 0 0; list-style: none; }
