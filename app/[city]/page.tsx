@@ -130,9 +130,15 @@ export default async function CityPage({ params }: Props) {
           </div>
           <nav className={s.ctabs} aria-label="Städte">
             {cities.map((c) => (
-              <Link key={c.slug} href={`/${c.slug}`} aria-current={c.slug === city.slug ? "page" : undefined}>
+              <Link
+                key={c.slug}
+                href={`/${c.slug}`}
+                aria-current={c.slug === city.slug ? "page" : undefined}
+                className={c.live ? undefined : s.ctabSoon}
+                title={c.live ? undefined : "Bald"}
+              >
                 {c.name}
-                {!c.live && <sup className={s.soonTag}>bald</sup>}
+                {!c.live && <span className={s.srOnly}> (bald)</span>}
               </Link>
             ))}
             <Link href="/apply">Deine Stadt?</Link>
