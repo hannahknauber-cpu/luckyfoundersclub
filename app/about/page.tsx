@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SiteShell, { styles as s } from "@/components/site/SiteShell";
 import JsonLd from "@/components/site/JsonLd";
+import Arrow from "@/components/site/Arrow";
 import { SITE_URL, cities, foundersIn, orgLd, site, websiteLd } from "@/lib/content";
 
 const title = "Über den Lucky Founders Club – Community für kreative Gründer*innen";
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const soon = cities.filter((c) => !c.live || foundersIn(c.slug).length === 0);
   const ld = [
     orgLd,
     websiteLd,
@@ -89,31 +91,44 @@ export default function AboutPage() {
             <h2 id="h-staedte">Unsere Städte</h2>
           </div>
           <div className={s.cities}>
-            {cities.map((c) => {
-              const fs = foundersIn(c.slug);
-              const live = c.live && fs.length > 0;
-              return (
-                <Link key={c.slug} href={`/${c.slug}`} className={`${s.city} ${live ? s.cityLive : ""}`}>
-                  {live ? (
+            {cities
+              .filter((c) => c.live && foundersIn(c.slug).length > 0)
+              .map((c) => {
+                const fs = foundersIn(c.slug);
+                return (
+                  <Link key={c.slug} href={`/${c.slug}`} className={`${s.city} ${s.cityLive}`}>
                     <div className={s.mosaic}>
                       {fs.slice(0, 3).map((f) => (
                         <Image key={f.image} src={f.image} alt="" width={320} height={400} sizes="120px" />
                       ))}
                     </div>
-                  ) : (
-                    <div className={s.empty}>bald</div>
-                  )}
-                  <h3>{c.name}</h3>
-                  <p>{live ? `${fs.length} Founder` : "Wir sammeln gerade die ersten Founder."}</p>
-                  <span className={s.go}>{live ? "Founder ansehen →" : "Vormerken →"}</span>
-                </Link>
-              );
-            })}
+                    <h3>{c.name}</h3>
+                    <p>{fs.length} Founder</p>
+                    <span className={s.go}>
+                      Founder ansehen <Arrow />
+                    </span>
+                  </Link>
+                );
+              })}
+            {soon.length > 0 && (
+              <div className={`${s.city} ${s.cityNext}`}>
+                <h3>Als Nächstes</h3>
+                <ul className={s.nextList}>
+                  {soon.map((c) => (
+                    <li key={c.slug}>
+                      <Link href={`/${c.slug}`}>{c.name}</Link>
+                    </li>
+                  ))}
+                </ul>
+                <p>Hier sammeln wir gerade die ersten Founder.</p>
+              </div>
+            )}
             <Link href="/apply" className={s.city}>
-              <div className={`${s.empty} ${s.emptyOpen}`}>?</div>
               <h3>Deine Stadt?</h3>
               <p>Du willst den Club in deine Stadt holen? Bewirb dich.</p>
-              <span className={s.go}>Bewerben →</span>
+              <span className={s.go}>
+                Bewerben <Arrow />
+              </span>
             </Link>
           </div>
         </div>
