@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import SiteShell, { styles as s } from "@/components/site/SiteShell";
 import JsonLd from "@/components/site/JsonLd";
+import Arrow from "@/components/site/Arrow";
 import { SITE_URL, cities, founderId, foundersIn, orgLd, site, websiteLd } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function Home() {
   const reel = cities
     .filter((c) => c.live)
     .flatMap((c) => foundersIn(c.slug).map((f) => ({ f, c })));
+  const firstLive = cities.find((c) => c.live);
   let loop = reel;
   while (loop.length > 0 && loop.length < 10) loop = [...loop, ...reel];
   const ld = [
@@ -46,9 +48,17 @@ export default function Home() {
       <section className={s.landing}>
         <div className={`${s.wrap} ${s.landingText}`}>
           <h1>{site.hero.headline}</h1>
-          <Link className={`${s.btn} ${s.btnBig}`} href="/apply">
-            {site.hero.button}
-          </Link>
+          <p className={s.heroSub}>{site.hero.sub}</p>
+          <div className={s.heroActions}>
+            <Link className={`${s.btn} ${s.btnBig}`} href="/apply">
+              {site.hero.button}
+            </Link>
+            {firstLive && (
+              <Link className={s.textLink} href={`/${firstLive.slug}`}>
+                Founder ansehen <Arrow />
+              </Link>
+            )}
+          </div>
         </div>
         {loop.length > 0 && (
           <div className={s.reel}>
