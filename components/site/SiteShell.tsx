@@ -106,7 +106,6 @@ function Footer() {
           <Link href="/impressum">Impressum</Link>
           <Link href="/impressum#datenschutz">Datenschutz</Link>
         </nav>
-        <p className={s.ftSmall}>© {new Date().getFullYear()} Lucky Founders Club</p>
       </div>
     </footer>
   );
