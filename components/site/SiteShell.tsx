@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { cities, liveCities, site } from "@/lib/content";
 import { displayFont, textFont } from "@/lib/fonts";
+import { CityDropdown, MobileMenu } from "./HeaderMenus";
 import s from "./site.module.css";
 
 type Props = {
@@ -28,11 +29,8 @@ export default function SiteShell({ current, join = true, children }: Props) {
   );
 }
 
-function SoonTag() {
-  return <span className={s.soonTag}>bald</span>;
-}
-
 function Header({ current }: { current: string }) {
+  const navCities = cities.map(({ slug, name, live }) => ({ slug, name, live }));
   return (
     <header className={`${s.top} ${current === "home" ? s.topHome : ""}`}>
       <div className={`${s.wrap} ${s.topInner}`}>
@@ -41,66 +39,17 @@ function Header({ current }: { current: string }) {
           <span className={s.logoText}>Lucky Founders Club</span>
         </Link>
         <nav className={s.dnav} aria-label="Hauptnavigation">
-          <div className={s.drop}>
-            <button
-              type="button"
-              className={`${s.dropBtn} ${cities.some((c) => c.slug === current) ? s.dropOn : ""}`}
-              aria-haspopup="true"
-            >
-              {cities.find((c) => c.slug === current)?.name ?? "Städte"}
-              <svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6">
-                <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" />
-              </svg>
-            </button>
-            <div className={s.dropPanel}>
-              <ul>
-                {cities.map((c) => (
-                  <li key={c.slug}>
-                    <Link
-                      href={`/${c.slug}`}
-                      className={c.live ? s.dropLive : undefined}
-                      aria-current={current === c.slug ? "page" : undefined}
-                    >
-                      {c.name}
-                      {!c.live && <SoonTag />}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              <Link className={s.dropMore} href="/apply">
-                Deine Stadt? <span aria-hidden="true">→</span>
-              </Link>
-            </div>
-          </div>
+          <CityDropdown cities={navCities} current={current} />
           <Link href="/about" aria-current={current === "about" ? "page" : undefined}>
             Über uns
           </Link>
         </nav>
-        <Link className={s.cta} href="/apply">
-          {site.hero.button}
-        </Link>
-        <details className={s.menu}>
-          <summary aria-label="Menü öffnen">
-            <span />
-            <span />
-            <span />
-          </summary>
-          <nav className={s.menuNav} aria-label="Mobil">
-            <span className={s.menuLabel}>Städte</span>
-            {cities.map((c) => (
-              <Link key={c.slug} href={`/${c.slug}`}>
-                {c.name}
-                {!c.live && <SoonTag />}
-              </Link>
-            ))}
-            <Link href="/apply">Deine Stadt?</Link>
-            <span className={s.menuLabel}>Club</span>
-            <Link href="/about">Über uns</Link>
-            <Link href="/apply" className={s.menuCta}>
-              {site.hero.button}
-            </Link>
-          </nav>
-        </details>
+        {current !== "apply" && (
+          <Link className={`${s.btn} ${s.cta}`} href="/apply">
+            {site.hero.button}
+          </Link>
+        )}
+        <MobileMenu cities={navCities} current={current} cta={site.hero.button} />
       </div>
     </header>
   );
