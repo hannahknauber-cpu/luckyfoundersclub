@@ -1,5 +1,4 @@
 import localFont from "next/font/local";
-import { DM_Sans } from "next/font/google";
 
 /* Markenschrift GT Maru (Grilli Type, Web-Lizenz vorhanden) */
 export const displayFont = localFont({
@@ -9,9 +8,17 @@ export const displayFont = localFont({
   fallback: ["ui-rounded", "system-ui", "sans-serif"],
 });
 
-export const textFont = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+/* Textschrift DM Sans, selbst gehostet aus dem npm-Paket @fontsource-variable/dm-sans
+   (kein Abruf bei Google während des Builds, keine Verbindung zu Google beim Besuch) */
+export const textFont = localFont({
+  src: [
+    {
+      path: "../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2",
+      weight: "100 1000",
+      style: "normal",
+    },
+  ],
   variable: "--lfc-text",
   display: "swap",
+  fallback: ["system-ui", "sans-serif"],
 });
