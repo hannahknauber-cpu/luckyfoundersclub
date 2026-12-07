@@ -84,6 +84,7 @@ collections:
             widget: object
             fields:
               - { name: headline, label: "Headline", widget: string }
+              - { name: sub, label: "Erklärzeile unter der Headline", widget: text }
               - { name: button, label: "Button", widget: string }
           - { name: tagline, label: "Tagline (Über uns)", widget: text }
           - name: about
