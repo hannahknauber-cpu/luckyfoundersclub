@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     siteName: "Lucky Founders Club",
     title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für kreative Founder. Erzähle deine Gründungsgeschichte, vernetze dich und lerne von den Besten!",
+      "Eine Community für kreative Founder: Wir erzählen Gründungsgeschichten, vernetzen Gründer*innen und lernen voneinander.",
     images: [
       {
         url: "/lfc/og-image.jpg",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für kreative Founder. Erzähle deine Gründungsgeschichte, vernetze dich und lerne von den Besten!",
+      "Eine Community für kreative Founder: Wir erzählen Gründungsgeschichten, vernetzen Gründer*innen und lernen voneinander.",
     images: ["/lfc/og-image.jpg"],
   },
   robots: {
