@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import SiteShell, { styles as s } from "@/components/site/SiteShell";
 import Arrow from "@/components/site/Arrow";
 import { cities } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "Seite nicht gefunden",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   const firstLive = cities.find((c) => c.live);
