@@ -6,7 +6,7 @@ import JsonLd from "@/components/site/JsonLd";
 import Arrow from "@/components/site/Arrow";
 import { SITE_URL, cities, foundersIn, orgLd, site, websiteLd } from "@/lib/content";
 
-const title = "Über den Lucky Founders Club – Community für kreative Gründer*innen";
+const title = "Über den Lucky Founders Club – Community für Gründer*innen";
 const description =
   "Was ist der Lucky Founders Club, wer steckt dahinter, in welchen Städten ist er aktiv und wie wirst du Teil davon?";
 
