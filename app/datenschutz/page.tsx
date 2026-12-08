@@ -5,7 +5,7 @@ import l from "@/components/site/legal.module.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Datenschutzerklärung | Lucky Founders Club" },
-  description: "Datenschutzerklärung der Website des Lucky Founders Club: Hosting, Schriften, Bewerbungsformular und deine Rechte.",
+  description: "Datenschutzerklärung der Website des Lucky Founders Club.",
   alternates: { canonical: "/datenschutz" },
   robots: { index: true, follow: true },
 };
@@ -26,80 +26,99 @@ export default function Datenschutz() {
 
       <div className={`${s.wrap} ${l.legal} ${l.single}`}>
         <div className={l.text}>
-          <h3>1. Verantwortliche</h3>
+          <h3>1. Verantwortlich</h3>
           <p>
-            Verantwortlich für die Datenverarbeitung auf dieser Website ist Hannah Knauber, Burgstallstraße 68, 70199
-            Stuttgart, E-Mail: <a href={`mailto:${MAIL}`}>{MAIL}</a>.
+            Hannah Knauber, Burgstallstraße 68, 70199 Stuttgart
+            <br />
+            E-Mail: <a href={`mailto:${MAIL}`}>{MAIL}</a>
           </p>
+          <p>Wenn hier von „wir“ die Rede ist, ist die Verantwortliche gemeint.</p>
 
           <h3>2. Hosting und Server-Logfiles</h3>
           <p>
-            Diese Website wird bei Vercel Inc. (USA) gehostet. Beim Aufruf der Seiten verarbeitet Vercel automatisch
-            technische Daten, die dein Browser übermittelt: IP-Adresse, Datum und Uhrzeit des Abrufs, aufgerufene
-            Seite, Referrer-URL, Browser und Betriebssystem. Das ist nötig, um die Website sicher und stabil
-            auszuliefern. Rechtsgrundlage ist unser berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO. Die Daten
-            können dabei in die USA übermittelt werden; die Übermittlung stützt sich auf den
-            Angemessenheitsbeschluss der EU-Kommission (EU-US Data Privacy Framework) bzw. auf
-            EU-Standardvertragsklauseln.
+            Die Website wird bei Vercel Inc., USA, gehostet. Bei jedem Seitenaufruf verarbeitet Vercel automatisch
+            Server-Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer-URL, Browser und
+            Betriebssystem. Diese Daten sind nötig, um die Website auszuliefern und vor Angriffen zu schützen.
+            Rechtsgrundlage ist unser berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO. Vercel verarbeitet die
+            Daten in unserem Auftrag und speichert sie nur so lange, wie es für diese Zwecke nötig ist.
           </p>
 
-          <h3>3. Schriftarten</h3>
+          <h3>3. Datenübermittlung in die USA</h3>
           <p>
-            Die Schriftarten dieser Website werden lokal von unserem Server geladen. Beim Seitenaufruf wird keine
-            Verbindung zu Google oder anderen Schriftanbietern hergestellt.
+            Vercel und Discord (siehe Punkt 5) sitzen in den USA. Werden Daten dorthin übermittelt, stützt sich das auf
+            den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework, soweit der Anbieter danach
+            zertifiziert ist, und im Übrigen auf EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO).
           </p>
 
-          <h3>4. Bewerbungsformular „Join the club“</h3>
+          <h3>4. Schriften</h3>
           <p>
-            Wenn du dich über das Formular bewirbst, verarbeiten wir die Angaben, die du dort machst: Name, dein
-            Business bzw. deine Idee, ob du an der Interview-Serie teilnehmen möchtest, deine E-Mail-Adresse und deine
-            Interessen. Wir nutzen sie ausschließlich, um deine Bewerbung zu prüfen und mit dir Kontakt aufzunehmen.
-            Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Anbahnung einer Teilnahme am Club).
-          </p>
-          <p>
-            Die Angaben werden uns über den Dienst Discord (Discord Inc., USA) zugestellt und dort in einem internen,
-            nicht öffentlichen Kanal gespeichert. Dabei können Daten in die USA übermittelt werden; die Übermittlung
-            stützt sich auf das EU-US Data Privacy Framework bzw. auf EU-Standardvertragsklauseln. Wir löschen deine
-            Angaben, sobald sie für die Bewerbung nicht mehr benötigt werden, spätestens sechs Monate nach Abschluss
-            des Bewerbungsprozesses, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.
+            Die Schriften dieser Website werden zusammen mit der Website über unseren Hosting-Anbieter ausgeliefert.
+            Eine Verbindung zu Google Fonts oder anderen Schriftanbietern wird dabei nicht aufgebaut.
           </p>
 
-          <h3>5. Kontakt per E-Mail</h3>
+          <h3>5. Bewerbungsformular</h3>
           <p>
-            Wenn du uns per E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten
-            (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Wir löschen die Daten, sobald die Anfrage erledigt ist.
+            Wenn du dich über „Join the club“ bewirbst, verarbeiten wir deinen Namen, deine E-Mail-Adresse, deine
+            Angaben zu deinem Business und zu deinen Interessen sowie deine Antwort zur Interview-Serie. Wir nutzen
+            diese Daten nur, um deine Bewerbung zu prüfen und dich zu kontaktieren. Rechtsgrundlage ist Art. 6 Abs. 1
+            lit. b DSGVO.
+          </p>
+          <p>
+            Deine Angaben sind freiwillig. Ohne sie können wir deine Bewerbung aber nicht bearbeiten.
+          </p>
+          <p>
+            Das Formular übermittelt deine Angaben in einen internen, nicht öffentlichen Kanal beim Dienst Discord
+            (Discord Inc., USA). Zugriff auf diesen Kanal hat nur unser Team. Wir löschen die Daten, sobald sie für die Bewerbung
+            nicht mehr gebraucht werden, spätestens sechs Monate nach Abschluss des Bewerbungsverfahrens, es sei denn,
+            eine gesetzliche Aufbewahrungspflicht steht dem entgegen.
           </p>
 
-          <h3>6. Links zu Instagram, LinkedIn und Founder-Websites</h3>
+          <h3>6. Kontakt per E-Mail</h3>
           <p>
-            Wir binden keine Social-Media-Plugins ein. Links zu Instagram, LinkedIn und den Websites der Founder sind
-            einfache Verweise: Erst wenn du darauf klickst, wirst du zum jeweiligen Anbieter weitergeleitet, und dort
-            gelten dessen Datenschutzbestimmungen.
+            Wenn du uns eine E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten.
+            Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um eine Teilnahme am Club geht, sonst Art. 6 Abs. 1
+            lit. f DSGVO. Wir löschen die Daten, wenn die Anfrage erledigt ist und keine Aufbewahrungspflicht besteht.
           </p>
 
-          <h3>7. Cookies und Tracking</h3>
+          <h3>7. Links zu Instagram, LinkedIn und Founder-Websites</h3>
           <p>
-            Diese Website setzt keine Cookies zu Analyse- oder Werbezwecken und verwendet keine Tracking-Tools. Nur im
-            geschützten Redaktionsbereich (/admin), den ausschließlich das Team nutzt, wird bei der Anmeldung ein
-            technisch notwendiges Cookie gesetzt (§ 25 Abs. 2 TDDDG).
+            Auf dieser Website sind keine Social-Media-Plugins eingebunden. Instagram, LinkedIn und die Websites der
+            Founder sind nur verlinkt. Erst wenn du einen Link anklickst, werden Daten an den jeweiligen Anbieter
+            übertragen. Für die Verarbeitung dort ist dieser Anbieter verantwortlich.
           </p>
 
-          <h3>8. Deine Rechte</h3>
-          <p>Du hast jederzeit das Recht auf</p>
+          <h3>8. Cookies</h3>
+          <p>
+            Diese Website setzt keine Cookies für Statistik, Marketing oder Werbung und bindet keine Analyse-Tools ein.
+            Nur beim Login in den internen Redaktionsbereich (/admin) wird ein technisch notwendiges Cookie gesetzt.
+            Dafür ist keine Einwilligung nötig (§ 25 Abs. 2 Nr. 2 TDDDG).
+          </p>
+
+          <h3>9. Keine automatisierten Entscheidungen</h3>
+          <p>Über Bewerbungen entscheiden Menschen. Ein automatisiertes Profiling findet nicht statt.</p>
+
+          <h3>10. Deine Rechte</h3>
+          <p>Du hast das Recht auf</p>
           <ul>
             <li>Auskunft über deine gespeicherten Daten (Art. 15 DSGVO),</li>
             <li>Berichtigung (Art. 16 DSGVO) und Löschung (Art. 17 DSGVO),</li>
             <li>Einschränkung der Verarbeitung (Art. 18 DSGVO),</li>
             <li>Datenübertragbarkeit (Art. 20 DSGVO),</li>
-            <li>Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO).</li>
+            <li>Widerspruch gegen Verarbeitungen nach Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO).</li>
           </ul>
           <p>
-            Schreib dafür einfach an <a href={`mailto:${MAIL}`}>{MAIL}</a>. Außerdem kannst du dich bei einer
+            Wende dich dafür an <a href={`mailto:${MAIL}`}>{MAIL}</a>. Außerdem kannst du dich bei einer
             Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die
             Informationsfreiheit Baden-Württemberg.
           </p>
 
-          <p className={l.stand}>Stand: November 2026</p>
+          <h3>11. Änderungen</h3>
+          <p>
+            Wir passen diese Datenschutzerklärung an, wenn sich die Website oder die Rechtslage ändert. Es gilt die
+            Fassung, die hier veröffentlicht ist.
+          </p>
+
+          <p className={l.stand}>Stand: Dezember 2026</p>
         </div>
         <p className={l.other}>
           Angaben zum Anbieter dieser Website findest du im <Link href="/impressum">Impressum</Link>.
