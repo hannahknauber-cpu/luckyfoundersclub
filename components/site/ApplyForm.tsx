@@ -13,17 +13,17 @@ const STEPS: { field: Field; question: string; description: string }[] = [
   {
     field: "business",
     question: "Was ist dein Business bzw. deine Business-Idee?",
-    description: "Ein paar Sätze genügen: Was machst du, und für wen?",
+    description: "Zwei, drei Sätze reichen. Was machst du, und für wen?",
   },
   {
     field: "interviewSeries",
     question: "Möchtest du Teil der Interview-Serie auf Instagram sein?",
-    description: "Ja oder nein, beides ist völlig in Ordnung.",
+    description: "Die Interviews erscheinen auf unserem Instagram-Kanal.",
   },
   {
     field: "email",
     question: "Unter welcher E-Mail-Adresse erreichen wir dich?",
-    description: "Hierhin schreiben wir dir für das Kennenlernen.",
+    description: "Darüber melden wir uns für das Kennenlernen.",
   },
   {
     field: "interests",
@@ -85,7 +85,7 @@ export default function ApplyForm() {
       setSubmitted(true);
       window.scrollTo({ top: 0 });
     } catch {
-      setSubmitError("Deine Bewerbung konnte gerade nicht gesendet werden. Deine Antworten sind noch da, versuch es bitte gleich noch einmal.");
+      setSubmitError("Das Senden hat nicht geklappt. Deine Antworten sind noch da, bitte versuch es gleich noch einmal.");
     } finally {
       setIsSubmitting(false);
     }
