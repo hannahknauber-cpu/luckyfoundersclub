@@ -107,9 +107,7 @@ export default function Datenschutz() {
             <li>Widerspruch gegen Verarbeitungen nach Art. 6 Abs. 1 lit. f DSGVO (Art. 21 DSGVO).</li>
           </ul>
           <p>
-            Wende dich dafür an <a href={`mailto:${MAIL}`}>{MAIL}</a>. Außerdem kannst du dich bei einer
-            Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die
-            Informationsfreiheit Baden-Württemberg.
+            Wende dich dafür an <a href={`mailto:${MAIL}`}>{MAIL}</a>. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren.
           </p>
 
           <h3>11. Änderungen</h3>
