@@ -6,8 +6,8 @@
 .block { display: grid; grid-template-columns: 1fr 2fr; gap: 56px; padding-top: 56px; scroll-margin-top: 90px; }
 .block + .block { border-top: 1px solid #111; margin-top: 56px; }
 .block h2 { font-size: clamp(30px, 3.6vw, 48px); }
-.text { max-width: 44em; }
-.text h3 { font-size: 22px; font-weight: 800; margin: 32px 0 8px; }
+.text { max-width: 38em; }
+.text h3 { font-size: 22px; font-weight: 700; margin: 36px 0 8px; }
 .text h3:first-child { margin-top: 0; }
 .text p, .text ul { margin: 0 0 14px; }
 .text ul { padding-left: 20px; }
@@ -16,7 +16,7 @@
 .text a { text-underline-offset: 3px; }
 .stand { font-size: 14px; color: #555; margin-top: 32px; }
 .single { padding-top: 40px; border-top: 1px solid #111; margin-top: 40px; }
-.other { max-width: 44em; margin: 48px 0 0; padding-top: 20px; border-top: 1px solid #d6d6d6; }
+.other { max-width: 38em; margin: 48px 0 0; padding-top: 20px; border-top: 1px solid #d6d6d6; }
 .other a { font-weight: 700; text-underline-offset: 3px; }
 @media (max-width: 860px) {
   .block { grid-template-columns: 1fr; gap: 16px; }
