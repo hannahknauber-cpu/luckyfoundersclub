@@ -147,14 +147,14 @@
 @media (hover: none) { .hint { display: none; } }
 
 /* Städte-Reiter */
-.ctabs { display: flex; gap: 32px; box-shadow: inset 0 -1px 0 var(--ink); margin-top: 40px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; touch-action: pan-x pan-y; scrollbar-width: none; }
+.ctabs { position: relative; display: flex; gap: 32px; box-shadow: inset 0 -1px 0 var(--ink); margin-top: 40px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; touch-action: pan-x pan-y; scrollbar-width: none; }
 .ctabs::-webkit-scrollbar { display: none; }
 .ctabs a { flex: none; text-decoration: none; font-size: 18px; padding: 0 0 16px; border-bottom: 4px solid transparent; white-space: nowrap; }
 .ctabs a:hover { border-color: var(--line); }
 .ctabs a[aria-current="page"] { font-weight: 700; border-color: var(--orange); }
 .ctabSoon { color: var(--muted); }
 .ctabSoon::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 7px; border-radius: 50%; background: var(--blue); vertical-align: 2px; }
-.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.srOnly { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 
 /* Porträt-Raster: S/W, beim Hover Farbe + Name/Marke */
 .pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px; padding-block: 40px clamp(56px, 8vw, 96px); }
