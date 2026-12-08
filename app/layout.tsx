@@ -6,11 +6,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.luckyfounders.c
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
+    default: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     template: "%s | Lucky Founders Club",
   },
   description:
-    "Kreative Gründer*innenstories aus Deutschland: Der Lucky Founders Club porträtiert Founder in Stuttgart, bald auch in weiteren Städten.",
+    "Gründer*innenstories aus Deutschland: Der Lucky Founders Club porträtiert Founder in Stuttgart, bald auch in weiteren Städten.",
   keywords: [
     "Lucky Founders Club",
     "Gründer Community",
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     locale: "de_DE",
     url: siteUrl,
     siteName: "Lucky Founders Club",
-    title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
+    title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Porträts, Reels und ein Netzwerk für kreative Gründer*innen, angefangen in Stuttgart.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
     images: [
       {
         url: "/lfc/og-image.jpg",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lucky Founders Club – Kreative Gründer*innenstories aus Deutschland",
+    title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Porträts, Reels und ein Netzwerk für kreative Gründer*innen, angefangen in Stuttgart.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
     images: ["/lfc/og-image.jpg"],
   },
   robots: {
