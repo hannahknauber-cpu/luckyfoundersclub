@@ -35,7 +35,6 @@ function Header({ current }: { current: string }) {
     <header className={`${s.top} ${current === "home" ? s.topHome : ""}`}>
       <div className={`${s.wrap} ${s.topInner}`}>
         <Link className={s.logo} href="/" aria-label="Lucky Founders Club, Startseite">
-          <Image src="/lfc/logo-black-180.png" alt="" width={44} height={44} priority />
           <span className={s.logoText}>Lucky Founders Club</span>
         </Link>
         <nav className={s.dnav} aria-label="Hauptnavigation">
@@ -75,8 +74,8 @@ function Footer() {
   return (
     <footer className={s.foot}>
       <div className={`${s.wrap} ${s.ft}`}>
-        <Link href="/" className={s.ftLogo} aria-label="Startseite">
-          <Image src="/lfc/logo-white-180.png" alt="Lucky Founders Club" width={88} height={88} />
+        <Link href="/" className={s.ftLogo}>
+          Lucky Founders Club
         </Link>
         <div>
           <p className={s.ftClaim}>{site.footer.claim}</p>
