@@ -36,10 +36,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const fs = foundersIn(city.slug);
   const live = city.live && fs.length > 0;
   const title = live
-    ? `Founder aus ${city.name} – ${fs.length} kreative Gründer*innen | Lucky Founders Club`
+    ? `Founder aus ${city.name} – ${fs.length} Gründer*innen | Lucky Founders Club`
     : `Lucky Founders Club in ${city.name} – bald`;
   const description = live
-    ? `Lerne kreative Gründer*innen aus ${city.name} kennen: ${fs
+    ? `Lerne Gründer*innen aus ${city.name} kennen: ${fs
         .map((f) => `${f.name} (${f.brand})`)
         .join(", ")}. Vorgestellt vom Lucky Founders Club.`
     : `Der Lucky Founders Club kommt nach ${city.name}. Du gründest dort? Bewirb dich jetzt und sei beim Start dabei.`;
