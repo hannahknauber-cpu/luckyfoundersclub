@@ -104,7 +104,7 @@ function Footer() {
           )}
           <Link href="/apply">Bewerben</Link>
           <Link href="/impressum">Impressum</Link>
-          <Link href="/impressum#datenschutz">Datenschutz</Link>
+          <Link href="/datenschutz">Datenschutz</Link>
         </nav>
       </div>
     </footer>
