@@ -8,7 +8,7 @@ import { SITE_URL, cities, foundersIn, orgLd, site, websiteLd } from "@/lib/cont
 
 const title = "Über den Lucky Founders Club – Community für kreative Gründer*innen";
 const description =
-  "Was ist der Lucky Founders Club? Wer steckt dahinter, in welchen Städten sind wir und wie wirst du Teil des Clubs? Alle Antworten auf einer Seite.";
+  "Was ist der Lucky Founders Club, wer steckt dahinter, in welchen Städten ist er aktiv und wie wirst du Teil davon?";
 
 export const metadata: Metadata = {
   title: { absolute: title },
