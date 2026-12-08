@@ -215,7 +215,7 @@ export default function ApplyForm() {
             />
             <p className={a.privacy}>
               Deine Angaben verwenden wir nur, um deine Bewerbung zu bearbeiten und mit dir Kontakt aufzunehmen. Mehr dazu
-              in unserer <Link href="/impressum#datenschutz">Datenschutzerklärung</Link>.
+              in unserer <Link href="/datenschutz">Datenschutzerklärung</Link>.
             </p>
           </>
         )}
