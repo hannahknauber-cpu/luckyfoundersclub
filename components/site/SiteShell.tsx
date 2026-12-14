@@ -74,15 +74,11 @@ function Footer() {
   return (
     <footer className={s.foot}>
       <div className={`${s.wrap} ${s.ft}`}>
-        <Link href="/" className={s.ftLogo}>
-          Lucky Founders Club
-        </Link>
-        <div>
+        <div className={s.ftBrand}>
+          <Link href="/" className={s.ftLogo}>
+            Lucky Founders Club
+          </Link>
           <p className={s.ftClaim}>{site.footer.claim}</p>
-          <p className={s.ftFunding}>
-            Gefördert von
-            <Image src="/STUTTGART%20mit%20Pferd%20wei%C3%9F.png" alt="Landeshauptstadt Stuttgart" width={140} height={36} />
-          </p>
         </div>
         <nav aria-label="Footer" className={s.ftNav}>
           {liveCities().map((c) => (
@@ -105,6 +101,16 @@ function Footer() {
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>
         </nav>
+        <div className={s.ftFunding}>
+          <span>Gefördert von</span>
+          <Image
+            src="/STUTTGART%20mit%20Pferd%20wei%C3%9F.png"
+            alt="Landeshauptstadt Stuttgart"
+            width={1670}
+            height={352}
+            sizes="160px"
+          />
+        </div>
       </div>
     </footer>
   );
