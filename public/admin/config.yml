@@ -15,10 +15,6 @@ public_folder: /founders
 site_url: https://www.luckyfounders.club
 display_url: https://www.luckyfounders.club
 logo_url: /lfc/logo-black-180.png
-media_library:
-  name: default
-  config:
-    max_file_size: 5000000
 
 collections:
   - name: inhalte
