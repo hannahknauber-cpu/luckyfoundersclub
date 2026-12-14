@@ -76,7 +76,7 @@ function Footer() {
       <div className={`${s.wrap} ${s.ft}`}>
         <div className={s.ftBrand}>
           <Link href="/" className={s.ftLogo}>
-            Lucky Founders Club
+            <Image src="/lfc/logo-white-180.png" alt="Lucky Founders Club, Startseite" width={88} height={88} />
           </Link>
           <p className={s.ftClaim}>{site.footer.claim}</p>
         </div>
