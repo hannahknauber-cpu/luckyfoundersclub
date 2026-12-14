@@ -224,8 +224,9 @@
 .joinGrid p { margin: 0 0 20px; }
 .foot { background: var(--ink); color: #fff; }
 .ft { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto); gap: 32px 48px; align-items: start; padding-block: 48px; }
-.ftBrand { display: grid; gap: 12px; }
-.ftLogo { font: 700 26px/1.1 var(--display); letter-spacing: -0.01em; text-decoration: none; color: #fff; max-width: 9em; }
+.ftBrand { display: flex; align-items: center; gap: 20px; }
+.ftLogo { display: block; flex-shrink: 0; line-height: 0; border-radius: 50%; }
+.ftLogo img { width: 88px; height: 88px; }
 .ftClaim { margin: 0; color: rgba(255, 255, 255, 0.8); }
 .ftNav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 20px; max-width: 560px; }
 .ftNav a { text-decoration: none; display: inline-block; padding-block: 6px; }
