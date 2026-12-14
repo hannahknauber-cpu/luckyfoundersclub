@@ -1,0 +1,43 @@
+/* Bewerbungsformular im Look der Website */
+.wrapper { background: var(--cream); padding: clamp(40px, 7vw, 96px) max(5vw, 16px) clamp(56px, 8vw, 112px); min-height: calc(100svh - 73px); }
+.form, .done { max-width: 680px; margin-inline: auto; }
+
+.progress { margin-bottom: clamp(28px, 5vw, 48px); }
+.progress p { margin: 0 0 10px; font-size: 15px; font-weight: 500; color: var(--muted); }
+.progress ol { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.progress li { flex: 1; height: 6px; border-radius: 999px; background: rgba(17, 17, 17, 0.12); transition: background-color .3s cubic-bezier(.2, .7, .2, 1); }
+.progress li.stepDone { background: var(--orange); }
+
+.question { margin-bottom: 24px; }
+.question h1 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.08; outline: none; }
+.question label { cursor: pointer; }
+.question p { margin: 12px 0 0; font-size: 18px; color: var(--muted); }
+
+.input { display: block; width: 100%; font: 400 19px/1.4 var(--text); color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 10px; padding: 14px 16px; min-height: 58px; transition: border-color .2s, box-shadow .2s; }
+.input::placeholder { color: #6b6b6b; }
+.input:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 4px rgba(250, 70, 0, 0.18); }
+.area { min-height: 150px; resize: vertical; }
+
+.options { display: grid; gap: 12px; }
+.option { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 58px; padding: 14px 18px; font: 500 19px var(--text); color: var(--ink); text-align: left; background: #fff; border: 2px solid var(--ink); border-radius: 10px; cursor: pointer; transition: background-color .2s, border-color .2s; }
+.option:hover { background: #fffdf3; border-color: var(--orange); }
+.option[aria-checked="true"] { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(250, 70, 0, 0.18); }
+.radio { flex: none; width: 22px; height: 22px; border: 2px solid var(--ink); border-radius: 50%; display: grid; place-content: center; }
+.option[aria-checked="true"] .radio::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--orange); }
+
+.privacy { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
+.privacy a { color: var(--ink); }
+.error { margin: 20px 0 0; padding: 12px 16px; border: 2px solid var(--orange-text); border-radius: 10px; background: #fff; color: var(--ink); font-size: 16px; }
+
+.actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 32px; }
+.actions > * { min-width: 140px; }
+
+.done h1 { font-size: clamp(32px, 5vw, 56px); margin-bottom: 16px; }
+.done p { margin: 0 0 28px; font-size: 19px; }
+
+@media (max-width: 560px) {
+  .actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .actions > span:empty { display: none; }
+  .actions > span:empty + button { grid-column: 1 / -1; }
+  .actions > * { min-width: 0; }
+}

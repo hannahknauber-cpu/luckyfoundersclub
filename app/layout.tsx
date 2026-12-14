@@ -1,27 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://luckyfoundersclub.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.luckyfounders.club";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    default: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     template: "%s | Lucky Founders Club",
   },
   description:
-    "Exklusive Community für ambitionierte Founder aus Stuttgart. Vernetze dich, lerne von den Besten und baue gemeinsam etwas Großes. Jetzt bewerben.",
+    "Gründer*innenstories aus Deutschland: Der Lucky Founders Club porträtiert Founder in Stuttgart, bald auch in weiteren Städten.",
   keywords: [
     "Lucky Founders Club",
     "Gründer Community",
@@ -37,12 +26,12 @@ export const metadata: Metadata = {
     locale: "de_DE",
     url: siteUrl,
     siteName: "Lucky Founders Club",
-    title: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für ambitionierte Founder. Vernetze dich und baue gemeinsam etwas Großes.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
     images: [
       {
-        url: "/LFC_Logo_Colored_Sand.png",
+        url: "/lfc/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Lucky Founders Club",
@@ -51,9 +40,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lucky Founders Club – Gründer*innenstories aus Stuttgart",
+    title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Exklusive Community für ambitionierte Founder. Vernetze dich und baue gemeinsam etwas Großes.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
+    images: ["/lfc/og-image.jpg"],
   },
   robots: {
     index: true,
@@ -76,7 +66,7 @@ export default function RootLayout({
   return (
     <html lang="de" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className="antialiased"
         suppressHydrationWarning
       >
         {children}

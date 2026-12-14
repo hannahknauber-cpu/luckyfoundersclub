@@ -1,0 +1,29 @@
+{
+  "cities": [
+    {
+      "slug": "stuttgart",
+      "name": "Stuttgart",
+      "live": true
+    },
+    {
+      "slug": "muenchen",
+      "name": "München",
+      "live": false
+    },
+    {
+      "slug": "berlin",
+      "name": "Berlin",
+      "live": false
+    },
+    {
+      "slug": "koeln",
+      "name": "Köln",
+      "live": false
+    },
+    {
+      "slug": "hamburg",
+      "name": "Hamburg",
+      "live": false
+    }
+  ]
+}
