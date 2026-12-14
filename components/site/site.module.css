@@ -223,11 +223,12 @@
 .joinGrid h2 { font-size: clamp(40px, 5.6vw, 76px); }
 .joinGrid p { margin: 0 0 20px; }
 .foot { background: var(--ink); color: #fff; }
-.ft { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto); gap: 32px 48px; align-items: start; padding-block: 48px; }
-.ftBrand { display: grid; gap: 12px; }
-.ftLogo { font: 700 26px/1.1 var(--display); letter-spacing: -0.01em; text-decoration: none; color: #fff; max-width: 9em; }
-.ftClaim { margin: 0; color: rgba(255, 255, 255, 0.8); }
-.ftNav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 20px; max-width: 560px; }
+.ft { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 32px 48px; align-items: start; padding-block: 48px; }
+.ftBrand { display: flex; align-items: center; gap: 20px; }
+.ftLogo { display: block; flex-shrink: 0; line-height: 0; border-radius: 50%; }
+.ftLogo img { width: 88px; height: 88px; }
+.ftClaim { margin: 0; max-width: 15em; color: rgba(255, 255, 255, 0.8); }
+.ftNav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 20px; margin-left: auto; max-width: 560px; }
 .ftNav a { text-decoration: none; display: inline-block; padding-block: 6px; }
 .ftNav a:hover { text-decoration: underline; }
 .ftFunding { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.2); font-size: 14px; color: rgba(255, 255, 255, 0.8); }
@@ -253,7 +254,7 @@
   .pcField { display: none; }
   .pcLinks a { font-size: 12px; padding: 4px 9px; }
   .ft { grid-template-columns: 1fr; }
-  .ftNav { justify-content: flex-start; }
+  .ftNav { justify-content: flex-start; margin-left: 0; }
   .ctabs { gap: 22px; margin-top: 28px; -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
   .ctabs a { font-size: 17px; padding-bottom: 12px; }
   .ctabs a:last-child { padding-right: 40px; }
