@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Bewerben",
   description:
-    "Bewirb dich für den Lucky Founders Club. Fülle das Bewerbungsformular aus und werde Teil der Gründer-Community aus Stuttgart.",
+    "Bewirb dich in zwei Minuten für den Lucky Founders Club, die Community für Gründer*innen aus ganz Deutschland.",
 };
 
 export default function ApplyLayout({
