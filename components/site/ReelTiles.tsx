@@ -6,10 +6,11 @@ export type ReelItem = {
   href: string;
   image: string;
   brand: string;
+  city: string;
   label: string;
 };
 
-/* Laufendes Porträtband der Startseite: Bild und Marke, beim Hovern farbig.
+/* Laufendes Porträtband der Startseite: Bild, Stadt und Marke, beim Hovern farbig.
    Ein Klick führt zur Stadtseite, direkt zum Founder. Name, Zitat und Links stehen dort. */
 export default function ReelTiles({ items }: { items: ReelItem[] }) {
   return (
@@ -29,6 +30,7 @@ export default function ReelTiles({ items }: { items: ReelItem[] }) {
                     priority={copy === 0 && i < 6}
                   />
                   <span className={s.reelCap}>
+                    <span className={s.reelCity}>{it.city}</span>
                     <span className={s.reelBrand}>{it.brand}</span>
                   </span>
                 </Link>
