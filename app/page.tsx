@@ -66,6 +66,7 @@ export default function Home() {
               href: `/${c.slug}#${founderId(f)}`,
               image: f.image,
               brand: f.brand,
+              city: c.name,
               label: `${f.brand}, ${f.name} aus ${c.name}`,
             }))}
           />
