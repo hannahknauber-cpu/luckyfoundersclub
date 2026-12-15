@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import SiteShell, { styles as s } from "@/components/site/SiteShell";
 import JsonLd from "@/components/site/JsonLd";
 import Arrow from "@/components/site/Arrow";
+import ReelTiles from "@/components/site/ReelTiles";
 import { SITE_URL, cities, founderId, foundersIn, orgLd, site, websiteLd } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -61,34 +61,17 @@ export default function Home() {
           </div>
         </div>
         {loop.length > 0 && (
-          <div className={s.reel}>
-            <div className={s.reelTrack}>
-              {[0, 1].map((copy) => (
-                <ul key={copy} className={s.reelList} aria-hidden={copy === 1 ? true : undefined}>
-                  {loop.map(({ f, c }, i) => (
-                    <li key={`${copy}-${i}`}>
-                      <Link href={`/${c.slug}#${founderId(f)}`} tabIndex={copy === 1 ? -1 : undefined}>
-                        <Image
-                          src={f.image}
-                          alt={copy === 1 ? "" : `${f.name} von ${f.brand}`}
-                          width={480}
-                          height={600}
-                          sizes="(max-width: 700px) 40vw, 240px"
-                          priority={copy === 0 && i < 6}
-                        />
-                        <span className={s.reelCap}>
-                          {f.brand}
-                          <small>
-                            {f.name}, {c.name}
-                          </small>
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              ))}
-            </div>
-          </div>
+          <ReelTiles
+            items={loop.map(({ f, c }) => ({
+              href: `/${c.slug}#${founderId(f)}`,
+              image: f.image,
+              name: f.name,
+              brand: f.brand,
+              city: c.name,
+              quote: f.quote,
+              reel: f.reel,
+            }))}
+          />
         )}
       </section>
     </SiteShell>
