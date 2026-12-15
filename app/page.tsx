@@ -65,11 +65,8 @@ export default function Home() {
             items={loop.map(({ f, c }) => ({
               href: `/${c.slug}#${founderId(f)}`,
               image: f.image,
-              name: f.name,
               brand: f.brand,
-              city: c.name,
-              quote: f.quote,
-              reel: f.reel,
+              label: `${f.brand}, ${f.name} aus ${c.name}`,
             }))}
           />
         )}
