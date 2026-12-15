@@ -10,11 +10,11 @@ export const metadata: Metadata = {
     template: "%s | Lucky Founders Club",
   },
   description:
-    "Gründer*innenstories aus Deutschland: Der Lucky Founders Club porträtiert Founder in Stuttgart, bald auch in weiteren Städten.",
+    "Gründer*innenstories aus Deutschland: Der Lucky Founders Club porträtiert Founder, erzählt, wie ihre Marken entstanden sind, und bringt sie zusammen.",
   keywords: [
     "Lucky Founders Club",
     "Gründer Community",
-    "Startup Stuttgart",
+    "Startup Deutschland",
     "Founder Netzwerk",
     "Gründer*innen",
     "Startup Community",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     siteName: "Lucky Founders Club",
     title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen in Deutschland.",
     images: [
       {
         url: "/lfc/og-image.jpg",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Lucky Founders Club – Gründer*innenstories aus Deutschland",
     description:
-      "Porträts, Reels und ein Netzwerk für Gründer*innen, angefangen in Stuttgart.",
+      "Porträts, Reels und ein Netzwerk für Gründer*innen in Deutschland.",
     images: ["/lfc/og-image.jpg"],
   },
   robots: {
