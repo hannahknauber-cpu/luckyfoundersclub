@@ -54,7 +54,11 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/LFC_Logo_Black_White.png", type: "image/png" },
+    ],
+    apple: "/LFC_Logo_Black_White.png",
   },
 };
 
