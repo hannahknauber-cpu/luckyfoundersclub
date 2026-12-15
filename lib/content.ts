@@ -20,6 +20,10 @@ export type Founder = {
   field?: string;
   website?: string;
   instagram?: string;
+  /** Zitat aus dem Reel, erscheint auf der Startseite */
+  quote?: string;
+  /** Link zum Reel auf Instagram */
+  reel?: string;
   image: string;
 };
 
