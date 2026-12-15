@@ -48,6 +48,8 @@ collections:
               - { name: field, label: "Kurzbeschreibung (z. B. Töpferwerkstatt)", widget: string, required: false }
               - { name: instagram, label: "Instagram-Handle (ohne @)", widget: string, required: false }
               - { name: website, label: "Website (z. B. https://beispiel.de)", widget: string, required: false }
+              - { name: quote, label: "Zitat aus dem Reel (kurz, erscheint auf der Startseite)", widget: text, required: false }
+              - { name: reel, label: "Link zum Reel (z. B. https://www.instagram.com/reel/…)", widget: string, required: false }
               - { name: image, label: "Porträt (Hochformat, farbig – Schwarzweiß macht die Seite)", widget: image }
 
       - name: cities
