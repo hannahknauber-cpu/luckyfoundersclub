@@ -84,6 +84,7 @@ collections:
               - { name: headline, label: "Headline", widget: string }
               - { name: sub, label: "Erklärzeile unter der Headline", widget: text }
               - { name: button, label: "Button", widget: string }
+              - { name: buttonNote, label: "Satz unter dem Button", widget: text, required: false }
           - { name: tagline, label: "Tagline (Über uns)", widget: text }
           - name: about
             label: Über uns
