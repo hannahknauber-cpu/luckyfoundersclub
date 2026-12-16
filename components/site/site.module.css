@@ -112,6 +112,7 @@
 .textLink:hover { color: var(--orange-text); }
 .btnBig { font-size: clamp(18px, 1.6vw, 22px); padding: 18px 34px; }
 .heroActions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+.heroNote { margin: 14px 0 0; font-size: 15px; line-height: 1.45; max-width: 30em; color: var(--muted); }
 .heroSub { margin: 0 0 clamp(24px, 3.5vh, 40px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; max-width: 34em; color: var(--ink); }
 
 /* Startseite */
@@ -169,6 +170,9 @@
 .pcQuote q { display: block; quotes: "„" "“"; }
 .pcQuote span { display: inline-block; margin-top: 6px; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 a.pcQuote:hover span { color: var(--green); }
+.pcReel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.pcReel:hover { color: var(--green); }
+.pcOn .pcReel, .pc:focus-within .pcReel { position: static; display: inline-block; width: auto; height: auto; overflow: visible; clip-path: none; margin-top: 12px; padding-block: 4px; }
 .pcLinks { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
 .pcLinks a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 6px 12px; border-radius: 999px; background: #fff; color: var(--ink); }
 .pcLinks a:hover { background: var(--green); }
@@ -179,6 +183,10 @@ a.pcQuote:hover span { color: var(--green); }
   .pc:hover img { filter: none; transform: scale(1.03); }
   .pc:hover .pcCap { background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.7) 70%, rgba(0, 0, 0, 0) 100%); }
   .pc:hover .pcMore { grid-template-rows: 1fr; opacity: 1; pointer-events: auto; }
+  .pc:hover .pcReel { position: static; display: inline-block; width: auto; height: auto; overflow: visible; clip-path: none; margin-top: 12px; padding-block: 4px; }
+}
+@media (hover: none) {
+  .pcReel { position: static; display: inline-block; width: auto; height: auto; overflow: visible; clip-path: none; margin-top: 8px; padding-block: 4px; }
 }
 
 .soon { padding-block: 48px 96px; max-width: 680px; }
@@ -280,6 +288,8 @@ a.pcQuote:hover span { color: var(--green); }
   .reel { height: clamp(200px, 34svh, 300px); }
 }
 @media (max-width: 420px) { .logo { font-size: 18px; } }
+/* Sehr schmale Handys: eine Spalte, damit offene Kacheln genug Platz haben */
+@media (max-width: 380px) { .pgrid { grid-template-columns: 1fr; gap: 16px; } }
 @media (prefers-reduced-motion: reduce) {
   .site * { transition: none !important; }
   .reelTrack { animation: none; }
