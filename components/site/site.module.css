@@ -288,8 +288,8 @@ a.pcQuote:hover span { color: var(--green); }
   .reel { height: clamp(200px, 34svh, 300px); }
 }
 @media (max-width: 420px) { .logo { font-size: 18px; } }
-/* Sehr schmale Handys: eine Spalte, damit offene Kacheln genug Platz haben */
-@media (max-width: 380px) { .pgrid { grid-template-columns: 1fr; gap: 16px; } }
+/* Handys im Hochformat: eine Spalte, damit offene Kacheln genug Platz haben */
+@media (max-width: 440px) { .pgrid { grid-template-columns: 1fr; gap: 16px; } }
 @media (prefers-reduced-motion: reduce) {
   .site * { transition: none !important; }
   .reelTrack { animation: none; }
