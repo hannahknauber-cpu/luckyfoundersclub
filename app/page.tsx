@@ -58,8 +58,8 @@ export default function Home() {
                 Founder ansehen <Arrow />
               </Link>
             )}
+            {site.hero.buttonNote && <p className={s.heroNote}>{site.hero.buttonNote}</p>}
           </div>
-          {site.hero.buttonNote && <p className={s.heroNote}>{site.hero.buttonNote}</p>}
         </div>
         {loop.length > 0 && (
           <ReelTiles
