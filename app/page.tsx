@@ -59,6 +59,7 @@ export default function Home() {
               </Link>
             )}
           </div>
+          {site.hero.buttonNote && <p className={s.heroNote}>{site.hero.buttonNote}</p>}
         </div>
         {loop.length > 0 && (
           <ReelTiles
