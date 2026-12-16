@@ -56,7 +56,7 @@ export default function PortraitCard({ founder, city, priority = false }: { foun
         alt={`${founder.name}, Gründer*in von ${founder.brand} in ${city.name}`}
         width={960}
         height={1200}
-        sizes="(max-width: 380px) 100vw, (max-width: 700px) 50vw, (max-width: 1100px) 50vw, 400px"
+        sizes="(max-width: 440px) 100vw, (max-width: 700px) 50vw, (max-width: 1100px) 50vw, 400px"
         priority={priority}
       />
       <div className={s.pcCap}>
