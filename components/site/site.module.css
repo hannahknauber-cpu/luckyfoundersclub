@@ -112,7 +112,7 @@
 .textLink:hover { color: var(--orange-text); }
 .btnBig { font-size: clamp(18px, 1.6vw, 22px); padding: 18px 34px; }
 .heroActions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
-.heroNote { flex-basis: 100%; order: 3; margin: -4px 0 0; font-size: 15px; line-height: 1.45; max-width: 30em; color: var(--muted); }
+.heroNote { flex-basis: 100%; order: 3; margin: -4px 0 0; padding-right: max(0px, calc(100% - 30em)); font-size: 15px; line-height: 1.45; color: var(--muted); }
 .heroActions .textLink { order: 2; }
 .heroSub { margin: 0 0 clamp(24px, 3.5vh, 40px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; max-width: 34em; color: var(--ink); }
 
