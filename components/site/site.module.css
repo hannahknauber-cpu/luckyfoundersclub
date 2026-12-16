@@ -112,7 +112,8 @@
 .textLink:hover { color: var(--orange-text); }
 .btnBig { font-size: clamp(18px, 1.6vw, 22px); padding: 18px 34px; }
 .heroActions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
-.heroNote { margin: 14px 0 0; font-size: 15px; line-height: 1.45; max-width: 30em; color: var(--muted); }
+.heroNote { flex-basis: 100%; order: 3; margin: -4px 0 0; font-size: 15px; line-height: 1.45; max-width: 30em; color: var(--muted); }
+.heroActions .textLink { order: 2; }
 .heroSub { margin: 0 0 clamp(24px, 3.5vh, 40px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; max-width: 34em; color: var(--ink); }
 
 /* Startseite */
@@ -267,6 +268,7 @@ a.pcQuote:hover span { color: var(--green); }
 @media (max-width: 700px) {
   .ftNav a { padding-block: 10px; }
   .heroActions { gap: 14px 22px; }
+  .heroNote { order: 1; margin: -6px 0 4px; }
   .pgrid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .pcCap { padding: 40px 10px 10px; }
   .pc h3 { font-size: 18px; }
